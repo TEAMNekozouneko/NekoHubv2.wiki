@@ -10,3 +10,8 @@
     * [/serverpanel](https://github.com/TEAMNekozouneko/NekoHubv2/wiki/Commands#serverpanel)
     * [/stick](https://github.com/TEAMNekozouneko/NekoHubv2/wiki/Commands#stick)
     * [/stickmenu](https://github.com/TEAMNekozouneko/NekoHubv2/wiki/Commands#stickmenu)
+  * [BungeeCord版](https://github.com/TEAMNekozouneko/NekoHubv2/wiki/Commands#bungeecord-version)
+    * [/bnekohubv2](https://github.com/TEAMNekozouneko/NekoHubv2/wiki/Commands#bnekohubv2)
+    * [/hub](https://github.com/TEAMNekozouneko/NekoHubv2/wiki/Commands#hub)
+    * [/lock-proxy](https://github.com/TEAMNekozouneko/NekoHubv2/wiki/Commands#lock-proxy)
+    * [/nickname](https://github.com/TEAMNekozouneko/NekoHubv2/wiki/Commands#nickname)
