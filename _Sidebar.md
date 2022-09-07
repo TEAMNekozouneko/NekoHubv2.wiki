@@ -1,5 +1,5 @@
-* [ホーム](https://github.com/TEAMNekozouneko/NekoHubv2/wiki)
-* [コマンド](https://github.com/TEAMNekozouneko/NekoHubv2/wiki/Commands)
+* **[ホーム](https://github.com/TEAMNekozouneko/NekoHubv2/wiki)**
+* **[コマンド](https://github.com/TEAMNekozouneko/NekoHubv2/wiki/Commands)**
   * [Spigot版](https://github.com/TEAMNekozouneko/NekoHubv2/wiki/Commands#spigot-version)
     * [/as](https://github.com/TEAMNekozouneko/NekoHubv2/wiki/Commands#as)
     * [/enderchest](https://github.com/TEAMNekozouneko/NekoHubv2/wiki/Commands#enderchest)
