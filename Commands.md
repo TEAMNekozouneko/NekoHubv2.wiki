@@ -112,3 +112,30 @@
 `/stickmenu`
 
 (ry
+
+## BungeeCord version
+
+### `/bnekohubv2`
+**エイリアス**: `/bnhv2`
+
+ステータスと全鯖でNekoHubを同期します。
+#### 引数
+`/bnekohubv2 (status|sync)`
+
+**status**: プラグインの状況を確認する  
+**sync**: 子サーバーのNekoHubを同期します
+### `/hub`
+**エイリアス**: `/lobby`
+
+サーバーに設定されているロビーに移動します。
+### `/lock-proxy`
+プロキシの新規アクセスを一時的に禁止します。  
+再度実行することで解除します。
+### `/nickname`
+**エイリアス**: `/bnick`
+
+ニックネームをセットします。
+#### 引数
+`/nickname <nickname>`
+
+`<nickname>`: 設定する名前
